@@ -1,0 +1,51 @@
+{
+  "apiRoutes": [],
+  "htmlRoutes": [
+    {
+      "file": "./(tabs)/index.tsx",
+      "page": "/(tabs)/index",
+      "namedRegex": "^(?:/\\(tabs\\))?(?:/)?$",
+      "routeKeys": {}
+    },
+    {
+      "file": "./(tabs)/history.tsx",
+      "page": "/(tabs)/history",
+      "namedRegex": "^(?:/\\(tabs\\))?/history(?:/)?$",
+      "routeKeys": {}
+    },
+    {
+      "file": "expo-router/build/views/Sitemap.js",
+      "page": "/_sitemap",
+      "namedRegex": "^/_sitemap(?:/)?$",
+      "routeKeys": {},
+      "generated": true
+    },
+    {
+      "file": "./onboarding.tsx",
+      "page": "/onboarding",
+      "namedRegex": "^/onboarding(?:/)?$",
+      "routeKeys": {}
+    },
+    {
+      "file": "./word/[word].tsx",
+      "page": "/word/[word]",
+      "namedRegex": "^/word/(?<word>[^/]+?)(?:/)?$",
+      "routeKeys": {
+        "word": "word"
+      }
+    }
+  ],
+  "notFoundRoutes": [
+    {
+      "file": "expo-router/build/views/Unmatched.js",
+      "page": "/+not-found",
+      "namedRegex": "^(?:/(?<notfound>.+?))?(?:/)?$",
+      "routeKeys": {
+        "notfound": "not-found"
+      },
+      "generated": true
+    }
+  ],
+  "redirects": [],
+  "rewrites": []
+}
